@@ -1,10 +1,8 @@
- * };
- */
-class Solution {
-public:
-    ListNode* deleteMiddle(ListNode* head) {
-        if (head == nullptr) return nullptr;
+        ListNode* curr = head;
+        ListNode* tmp = nullptr;
+        n /= 2;
 
-        if (head->next == nullptr) {
-
-            return nullptr;
+            p = p->next;
+        }
+        while (p != nullptr) {
+            n ++;
