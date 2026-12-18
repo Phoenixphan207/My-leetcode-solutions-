@@ -19,13 +19,7 @@ public:
             left++;
         }
 
-        vector<int> res(arr1.size() + arr2.size() , 0);
-        for (int i = 0 ; i < arr1.size() ; i++) {
-            res[i] = arr1[i];
-        }
-        for (int i = 0 ; i < arr2.size(); i++) {
-            res[i + arr1.size()] = arr2[i];
-        }
-        return res;
+        arr1.insert(arr1.end(), arr2.begin(), arr2.end());
+        return arr1;
     }
 };
